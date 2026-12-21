@@ -1,4 +1,4 @@
-#Write a Python program that identifies the character appearing most frequently in a string.
+#Python program that identifies the character appearing most frequently in a string.
 text="pProgramming"
 text=text.lower()
 frequency={}
