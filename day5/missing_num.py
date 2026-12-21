@@ -7,5 +7,4 @@ for num in range(1,len(num_list)+2):
         break
 else:
         print("No number is missing")
-print(missing)
-
+        
